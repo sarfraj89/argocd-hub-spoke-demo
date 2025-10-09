@@ -98,7 +98,7 @@ Full GitOps workflow with minimal manual intervention
 
 **Sarfraj Khan**  
 DevOps Engineer | Cloud & Kubernetes Enthusiast  
-🌐 [LinkedIn](https://www.linkedin.com/in/sarfraj-khan-524a86336/)
+[LinkedIn](https://www.linkedin.com/in/sarfraj-khan-524a86336/)
 
 ---
 
